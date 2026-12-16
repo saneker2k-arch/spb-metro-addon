@@ -1,0 +1,7 @@
+{
+  "block.spb_metro_addon.ticket_machine": "Билетный автомат СПб",
+  "block.spb_metro_addon.top_up_terminal": "Терминал пополнения СПб",
+  "block.spb_metro_addon.tripod_turnstile": "Турникет-трипод СПб",
+  "block.spb_metro_addon.glass_turnstile": "Стеклянный турникет СПб",
+  "item.spb_metro_addon.metro_ticket": "Билет метро Санкт-Петербурга"
+}

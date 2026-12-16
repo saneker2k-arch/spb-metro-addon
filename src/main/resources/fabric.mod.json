@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "spb_metro_addon",
+  "version": "${version}",
+  "name": "SPb Metro Addon",
+  "description": "Saint Petersburg Metro ticket machines and turnstiles for MTR.",
+  "authors": [
+    "SPb Metro Addon Team"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.spbmetro.addon.SpBMetroAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.19.4",
+    "fabric-api": "*",
+    "mtr": "*"
+  }
+}

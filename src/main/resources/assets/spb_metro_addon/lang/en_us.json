@@ -1,0 +1,7 @@
+{
+  "block.spb_metro_addon.ticket_machine": "Saint Petersburg Ticket Machine",
+  "block.spb_metro_addon.top_up_terminal": "Saint Petersburg Top-up Terminal",
+  "block.spb_metro_addon.tripod_turnstile": "Saint Petersburg Tripod Turnstile",
+  "block.spb_metro_addon.glass_turnstile": "Saint Petersburg Glass Turnstile",
+  "item.spb_metro_addon.metro_ticket": "Saint Petersburg Metro Ticket"
+}

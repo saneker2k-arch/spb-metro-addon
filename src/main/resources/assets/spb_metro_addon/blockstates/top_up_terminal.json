@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "spb_metro_addon:block/top_up_terminal"
+    }
+  }
+}
