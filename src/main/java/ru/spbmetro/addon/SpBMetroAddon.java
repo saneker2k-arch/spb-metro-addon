@@ -4,10 +4,10 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
-import net.minecraft.block.BlockItem;
 import net.minecraft.block.Blocks;
 import net.minecraft.block.HorizontalFacingBlock;
 import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
@@ -24,14 +24,15 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Direction;
 import net.minecraft.util.math.random.Random;
 import net.minecraft.util.hit.BlockHitResult;
-import net.minecraft.util.registry.Registry;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
 import net.minecraft.world.World;
 
 public class SpBMetroAddon implements ModInitializer {
     public static final String MOD_ID = "spb_metro_addon";
     public static final Identifier BUY_TICKETS = new Identifier(MOD_ID, "buy_tickets");
 
-    public static final Item TICKET = Registry.register(Registry.ITEM,
+    public static final Item TICKET = Registry.register(Registries.ITEM,
             new Identifier(MOD_ID, "metro_ticket"), new Item(new Item.Settings().maxCount(64)));
 
     public static final Block TICKET_MACHINE = registerBlock("ticket_machine",
@@ -44,8 +45,8 @@ public class SpBMetroAddon implements ModInitializer {
             new TurnstileBlock(AbstractBlock.Settings.copy(Blocks.IRON_BLOCK).strength(3.0f).nonOpaque()));
 
     private static Block registerBlock(String name, Block block) {
-        Registry.register(Registry.BLOCK, new Identifier(MOD_ID, name), block);
-        Registry.register(Registry.ITEM, new Identifier(MOD_ID, name), new BlockItem(block, new Item.Settings()));
+        Registry.register(Registries.BLOCK, new Identifier(MOD_ID, name), block);
+        Registry.register(Registries.ITEM, new Identifier(MOD_ID, name), new BlockItem(block, new Item.Settings()));
         return block;
     }
 

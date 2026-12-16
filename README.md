@@ -41,3 +41,9 @@ gradle build
 Сборка использует Fabric Loom 1.10.5 и Gradle 8.12.1. Это устраняет ошибку несовместимости, когда зависимость MTR собрана Loom 1.10.5, а проект пытается обработать её старым Loom 1.6.x.
 Minecraft остаётся 1.19.4, Java — 17.
 Локальная сборка: используйте Gradle 8.12.1 (`gradle build --no-daemon`).
+
+
+## Исправление импортов Minecraft 1.19.4 (0.3.2)
+- BlockItem перенесён в `net.minecraft.item.BlockItem`.
+- Регистры переведены на `net.minecraft.registry.Registries`.
+- Удалены старые импорты `net.minecraft.util.registry`.
