@@ -12,6 +12,9 @@
   "entrypoints": {
     "main": [
       "ru.spbmetro.addon.SpBMetroAddon"
+    ],
+    "client": [
+      "ru.spbmetro.addon.client.SpBMetroAddonClient"
     ]
   },
   "depends": {
